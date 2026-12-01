@@ -2009,3 +2009,83 @@ Landforms:
 ![](pics/milankovitch_theory.png)
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/6lbJrvtxWNE?si=2mmYZPvUp0YikcH5" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+# Humans as Agents of Geomorphic Change
+
+**2026-11-30**
+
+How humans have influenced the morphology, climate and ecosystems of Earth. River systems, mining/excavation, climate change, ecosystem change. Are we in the *Anthropocene*?
+
+## Records of past climate
+
+- Human records
+    - Very recent: instrumental record
+    - Less recent: art and written records, e.g., Little Ice Age (1350-1850, *The Frozen Thames* 1677)
+- Geomorphology
+    - River deltas: record position of coast
+    - U-shaped valley indicates shaped by glacier (i.e., cold climate)
+- Ice cores: climate change (oxygen isotopes, atmospheric composition, dust)
+- Geological/fossil record
+    - Record environmental conditions when rock was deposited
+    - Physical characteristics of sediment, structural organisation, chemistry of minerals and preserved fossils
+- Climate change: rate of change is what is anomalous
+    - Sea level rise
+    - Shifting of biomes
+    - Extreme weather
+
+## Soil degradation
+
+![](pics/soil_degradation_risk_dist.png)
+
+- Rate of degradation increasing with larger scale agriculture
+    - Erosion, salinization, deforestation, overgrazing, desertification, and more
+    - Losses of topsoil and declines in vegetation and food production
+    - Poor agricultural practices: overgrazing, improper soil-moisture management, salinisation, deforestation, nutrient depletion
+- Result: loss of arable land and food supply
+- **Desertification:** expansion of desert along margins of semiarid and arid lands
+
+> "the lifespan of agricultural soils predicts reasonably well the historical pattern of a 500- to several-thousand-year lifespan for major civilizations around the world, supporting the argument that it was not the axe that cleared forests but the plow that followed that undermined many ancient societies"
+> 
+> --- David R Montgomery, "Dirt: The Erosion of Civilizations"
+
+## Deforestation
+
+- Land cleared for timber, fuel wood, pasture, agriculture, land development
+- Logging practices: clear cutting, selective cutting, slash & burn (tropical forests/oxisols)
+- But often deforestation is a consequence:
+    - Madre de Dios river in southern Peru, gold mining ([GEE timelapse](https://earthengine.google.com/timelapse/))
+    
+## Biotic change
+
+Invasive/introduced species: competition, disease, pessts, unbalanced predation. e.g., Asian/Silver carp:
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/rPeg1tbBt0A?si=RCXXJzLQs-7DHAMm" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+Mississippi network not truly connected to Great Lakes, but we've made channels to do so. To prevent these carps from penetrating the Great Lakes, there are electric barriers that zap water coming in with ships. Other methods attempted, sonic booms.
+
+Skarping:
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/uqykDINEcGo?si=AzGpgzsMM_iZqoHo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+Kudzu (*Pueraria montana*): vine introduced as shade plants and prevention of mass wasting; near road cuts. Zebra mussels.
+
+[How wolves change rivers](https://www.youtube.com/watch?v=ysa5OBhXz-Q): trophic cascades are beneficial, but its extent is debatable (other factors): where did trees come back (mostly valley bottoms where there was water, not bare valley walls). But still demonstrates the importance of abiotic-biotic link: ecosystem engineers like beavers important too, river meandering/erosion, etc.
+
+- Dam construction: how to maintain water supply in regions with wet/dry seasons? 
+- Three Gorges Dam, Yangtze River: largest hydroelectric power station in the world ([video first 9 min](https://www.youtube.com/watch?v=b8cCsUBYSkw))
+- Dam removal and stream "restoration": [Marmot Dam](https://www.youtube.com/watch?v=i1NI2ia3nDw), [Elwha Dam](https://www.youtube.com/watch?v=bUZE7kgXKJc)
+
+![](pics/dam_effects.jpg)
+
+- Engineering, mining, excavation: Palm Island, Dubai ([3:05--5:52](https://www.youtube.com/watch?v=0BXGh0EYJtE)), [Dubai coastal expansion GEE](https://earthengine.google.com/timelapse/?location=dubai)
+- Mining and mountaintop removal
+
+- Roger Hooke: Humans as geomorphic agents
+    - (1999) Spatial distribution of human geomorphic activity in the United States: Comparison with rivers, Earth Surface Processes and Landforms, 24, pp. 687-692
+    - (2000) On the history of humans as geomorphic agents, Geology, 28(9), pp. 843-846
+
+## Anthropocene?
+
+- Biological evidence: extinctions, biodiversity
+- Climatological evidence: atmospheric composition, water temperatures, glacial ice volume
+- Geological evidence: sea-level rise, rates of weathering, erosion/deposition of sediment, mass movement of earth materials
