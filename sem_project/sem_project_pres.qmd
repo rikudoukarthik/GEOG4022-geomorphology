@@ -1,0 +1,217 @@
+---
+title: "Geodiversity of drylands"
+subtitle: "And influence on bird communities"
+author:
+  - name: Karthik Thrikkadeeri
+    orcid: 0000-0003-2863-5879
+    affiliations: 
+      - PhD Candidate, Montaño Lab, Dept. of Biological Sciences
+embed-resources: true
+number-sections: false
+format: 
+  revealjs:
+    title-slide-attributes:
+      data-background-image: pics/dry_penukonda.jpg
+      data-background-size: cover
+      data-background-opacity: "0.5"
+    transition: fade
+    background-transition: fade
+    theme: simple
+    # theme: [default, ../_extensions/clean_kartrix/clean.scss]
+    scrollable: false
+    menu: 
+      side: left
+  
+bibliography: ../phd.json
+csl: "../geomorphology.csl"
+
+highlight-style: tango
+execute:
+  warning: false
+  echo: false
+  cache: false
+engine: knitr # specify engine binding for when no code chunks
+editor_options: 
+  chunk_output_type: console
+---
+
+```{r setup}
+library(here)
+library(ggplot2)
+library(patchwork)
+library(dplyr)
+
+# source(here("scripts/helpers.R"))
+# source("https://raw.githubusercontent.com/rikudoukarthik/phd-thesis/refs/heads/main/scripts/helpers.R?token=GHSAT0AAAAAAESWCHASN573CY5LQSODLQ462YO6ULQ")
+```
+
+# {background-image="pics/dry_penukonda.jpg" background-size="cover"}
+
+# Drivers of dryland bird communities: A multi-scale approach {background-image="pics/dry_penukonda.jpg" background-size="cover" background-opacity="0.5"}
+
+# Chapter 1 {background-image="pics/dry_penukonda.jpg" background-size="cover" background-opacity="0.5"}
+
+How does the environment shape global diversity patterns of dryland bird assemblages?
+
+## Drylands {auto-animate=true background-image="pics/zomer_fig2.png" background-size="60%" background-position="bottom"}
+
+$$
+Aridity\ Index = \frac{MA\_Prec}{MA\_ET_0} \lt 0.65
+$$
+
+::: footer
+@zomer2022
+:::
+
+## {auto-animate=true background-image="pics/dryland_cats_dist.png" background-size="cover"}
+
+![](pics/zomer_ai_cats.png){.fragment height="300px" fig-align="center"}
+
+::: footer
+@zomer2022
+:::
+
+## {auto-animate=true background-image="pics/aridity_thresholds.png" background-size="cover"}
+
+::: footer
+@berdugo2022
+:::
+
+## Macroecology {background-image="pics/tukiainen2023_three_env_systems.png" background-position="bottom right" background-size="30%"}
+
+- **Drylands:** biodiversity assumed to be low
+- **Environment:** temperature, precipitation, *elevation*
+
+Nexus: lithosphere, hydrosphere, atmosphere, biosphere
+
+Multiple dimensions of geosphere!
+
+## The Geodiversity Framework {background-image="pics/tukiainen2023_three_env_systems.png" background-position="right" background-size="30%"}
+
+"Abiotic equivalent of biodiversity"
+
+::: footer
+@gray2013; @tukiainen2023
+:::
+
+## The Geodiversity Framework {background-image="pics/tukiainen2023_3div.png" background-position="right" background-size="20%"}
+
+- Ecological concepts & techniques: quantifying diversity
+- Appropriation by geoscientists
+- Holistic quantification: heterogeneity, configuration
+
+::: footer
+@tukiainen2023
+:::
+
+## The Geodiversity Framework 
+
+Species vs geofeatures
+
+![](pics/maliniemi2024.png){fig-align="center" height="400px"}
+
+::: footer
+@maliniemi2024
+:::
+
+## 
+
+![](pics/alahuhta2020.png){fig-align="center"}
+
+![](pics/vernham2023.png){fig-align="center"}
+
+## 
+
+![](pics/eldridge_2020_biocrusts.png){height="300px" fig-align="center"}
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOP4rG9M4NcKmLN0NVGYlwchj8cY8ftvjRQw3FGAR_9og-dkVtnie_Wk8F&s=10){width="49%"} ![](pics/biocrusts_knowable_magazine.png){width="49%"}
+
+# Quantifying geodiversity
+
+## {background-image="pics/hjort2021_geodiv_field_quant.png" background-size="contain"}
+
+## Geodiversity Index {background-image="pics/pollman2024_flowchart.png" background-position="right" background-size="40%"}
+
+:::: {.columns}
+
+::: {.column width="60%"}
+- *GLiM*: 15 lithological types
+- *SoilGrids250*: 30 soil types
+- *MERIT DEM*: topographic heterogeneity
+    - Approx. geomorphology
+    - Misses genetic information about landforms
+- *GLoRiC* + *lakes dataset of the world*: river length + lake area
+:::
+
+::::
+
+::: footer
+@polman2024
+:::
+
+## Geodiversity Index {background-image="pics/pollman2024_flowchart.png" background-position="right" background-size="40%"}
+
+:::: {.columns}
+
+::: {.column width="60%"}
+- Zonal stats on 10 km $\times$ 10 km grid
+- Jenks natural-breaks: 5 classes
+- Sum of 4 dimensions = Geodiversity Index
+:::
+
+::::
+
+::: footer
+@polman2024
+:::
+
+# Are global drylands equally low in all aspects of geodiversity?
+
+## {background-image="pics/geodiv_fig_hist_comparison.png" background-size="contain"}
+
+## {background-image="pics/geodiv_fig_hist_4dim.png" background-size="contain"}
+
+# How does geodiversity change with aridity?
+
+## {background-image="pics/geodiv_fig_aridity.png" background-size="contain"}
+
+## {background-image="pics/geodiv_index.png" background-size="cover"}
+
+# My Question {background-color="black" background-image="pics/map_richness.png" background-size="contain" background-opacity="70%"}
+
+**To what extent can geodiversity explain bird diversity in drylands?**
+
+# Thank you! {.smaller background-image="pics/wntit_rubina_rajan.png" background-size="50%" background-position="right" background-color="#e3c4a5ff"}
+
+Find me at...
+
+`r fontawesome::fa("github")` [rikudoukarthik](https://github.com/rikudoukarthik)
+
+`r fontawesome::fa("bluesky")` [kartrick.bsky.social](https://bsky.app/profile/kartrick.bsky.social)
+
+`r fontawesome::fa("globe")` [kartrick.com](https://kartrick.com)
+
+::: footer
+
+Illustration: White-naped Tits (*Machlolophus nuchalis*) on *Acacia* sp. by [Rubina Rajan, CC-BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
+Slides made with &#10084; and `r fontawesome::fa("r-project")` in **Quarto**
+
+:::
+
+## References
+
+::: {#refs}
+
+:::
+
+<!-- ```{r, dev='svg', dev.args=list(bg="transparent")} -->
+<!-- #| fig.height: 4 -->
+<!-- (gg_pred("Aridity", "Taxonomic Diversity", relation = "indirect") | -->
+<!--   gg_pred("Aridity", "Functional Diversity", relation = "direct") | -->
+<!--   gg_pred("Aridity", "Phylogenetic Diversity", relation = "indirect")) + -->
+<!--   plot_annotation(theme = theme( -->
+<!--     plot.background = element_rect(fill = "transparent", colour = NA), -->
+<!--     panel.background = element_rect(fill = "transparent", colour = NA) -->
+<!--   )) -->
+<!-- ``` -->

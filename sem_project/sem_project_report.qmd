@@ -1,0 +1,142 @@
+---
+title: "Geodiversity of drylands, and its influence on bird communities"
+author: "Karthik Thrikkadeeri"
+bibliography: ../phd.json
+csl: "../geomorphology.csl"
+format: 
+  html: 
+    embed-resources: true
+    number-sections: false
+  docx:
+    reference-doc: "../word_template.docx"
+    number-sections: false
+    embed-resources: true
+other-links:
+  - text: Class Presentation
+    href: sem_project_pres.html
+    icon: file-earmark-slides
+    target: _blank
+knitr:
+  opts_chunk:
+    echo: false
+    warning: false
+    message: false
+editor_options: 
+  chunk_output_type: console
+---
+
+```{r setup}
+library(tidyverse)
+library(ggplot2)
+library(lubridate)
+library(here)
+
+
+```
+
+# Introduction
+
+## Defining drylands
+
+Among the few generalisations in ecology is that rainfall and temperature represent the main axes of variation across the world's terrestrial biomes [@whittaker1975; @lawton1999]. Drylands are a biome characterised by water scarcity, with evapotranspiration exceeding precipitation rates. This water scarcity is often quantified using the aridity index, i.e., the ratio between annual precipitation and annual potential evapotranspiration (@eq-ai), and drylands are defined as regions with aridity index values less than 0.65 [@fao2019; @cherlet2018; @higgins2016]. They can be further subdivided into four categories based on these values: dry subhumid, semiarid, arid and hyperarid. Regions with aridity index greater than 0.65 are classified as humid, or more broadly as non-drylands. 
+
+$$
+Aridity\ Index = \frac{MA\_Prec}{MA\_ET_0}
+$$ {#eq-ai}
+where:  
+    $MA\_Prec =$ Mean Annual Precipitation  
+    $MA\_ET_0 =$ Mean Annual Reference Evapotranspiration
+
+Broadly, some notable features of drylands are their low average rainfall and high variability in rainfall, typically high temperatures and frequent or severe droughts, high soil salinity due to low surface water runoff, and generally sparse cloud cover which results in maximum surface solar radiation [@wale2013]. They are dynamic open systems and therefore have certain thresholds that can abruptly shift their functioning to a different equilibrium state. For instance, the transition between arid and semiarid at aridity index around 0.2, is an important threshold where species interactions have been observed to shift from typical positive interactions to more negative ones in plant-fungal networks [@berdugo2022]. 
+
+This becomes especially relevant in light of the fact that drylands contain ecosystems that have traditionally been disregarded and consequently face the greatest threats. Drylands are globally important socioecological systems [@safriel2008], and together with greater developmental pressures and climate change impacts via dryland expansion and desertification, developing countries in the Global South bear the brunt of dryland degradation.
+
+## Ecology of drylands
+
+Historical and cultural misconceptions and misunderstandings of land "value" haunt dryland ecology [@magavern2026; @lewin2026]. Drylands have generally received much less research attention than their more spectacular wet forest counterparts, especially in the tropics. However, in the last decade or two, dryland plants have started receiving attention, and multiple large collaborative networks have been established to study drylands [@maestre2021]. 
+
+From the plant perspective, drylands are home to many unique plant lineages and represent a net biogeographic sink [@maestre2021]. Dryland plants also testify against well-established biogeographic hypotheses, such as the latitudinal diversity gradient which states that equatorial latitudes will harbour greatest diversity. Due to their low net primary productivity, drylands also exhibit spatially heterogeneous patterning in vegetation. Beyond plants, much of the ecological research such as in birds has focused on physiology and metabolism, or on very local scales. 
+
+However, assessing the overall functioning of drylands at a landscape scale from a systems perspective requires looking at community assemblages and their interactions. While species interactions are difficult to measure and quantify at large spatial and temporal scales, macroecological questions try to uncover patterns in various dimensions of biological diversity of communities, and link them to mechanistic processes. Most fundamentally, macroecology tries to ascertain the relationships between abiotic and biotic factors in the environment.
+
+Unfortunately, ecologists often too narrowly define the abiotic environment solely from the climatic lens. Climate has complex interactions with both biotic factors such as disturbance regimes and evolutionary history, and other abiotic factors such as geodiversity [@lawton1999] which can be considered the abiotic equivalent of biodiversity [@gray2013]. This is one reason that the boundaries between climatically defined biomes are not always sharply defined. Thus, the three fundamental entities of climate, geodiversity and biodiversity collectively make up all natural systems [@alahuhta2024], and must therefore be assessed together. 
+
+## The geodiversity framework
+
+In the context of global change, although climate and biodiversity are now household names, geodiversity is still often ignored or (mis)perceived either too broadly or too narrowly [@maliniemi2024]. In reality, it is narrower and more specific than the all-encompassing concept of environmental heterogeneity, which includes climate and biotic variables too. But while individual abiotic variables have been of interest for a long time---in both ecology and geoscience---the concept is broader than this, and aims to be more complex and holistic. 
+
+In the geodiversity framework [@gray2013], instead of assessing individual abiotic variables in isolation, multiple abiotic features (landforms, water bodies, lithology, soils, etc.) are aggregated whilst accounting for the heterogeneity in them. That is, the configuration of these abiotic variables is a central unit of information, and this yields more detailed insight than rough measures of, say, topography. According to the 2024 Royal Society working definition [@bailey2024], the four components of geodiversity are geology, geomorphology, hydrology and pedology. Quantitative assessment of geodiversity can be through empirical field observation [@hjort2022], or using existing information on non-living nature in maps, GIS-derived databases, and satellite images. Thus, this approach is not only quantifiable, but also spatially explicit and scalable.
+
+The concept was first formalised in 1993 following the Rio Earth Summit, when geoscientists realised that they also studied various phenomena threatened by human actions, like biodiversity scientists. This has eventually led to major theoretical and analytical developments in the field, often appropriating concepts and techniques from ecology and biodiversity science, such as $\alpha$, $\beta$ and $\gamma$ diversity [@tukiainen2023] and geodiversity uniqueness [adapted from ecological uniqueness, @alahuhta2024]. There has also been application of the concept to ideas regarding geodiversity services and geoindicators [@alahuhta2024; @fox2022; @polman2024]. The last decade has seen the greatest advancements in geodiversity research [@bailey2024], coming back full circle in efforts to test the relationship between geodiversity and biodiversity [@alahuhta2020; @tukiainen2023a; @vernham2023].
+
+## Geodiversity-biodiversity relationship
+
+Historically, geodiversity and biodiversity seem to have been considered independently, often using value-based qualitative frameworks. This makes sense because they each have distinct elements from which associated values of aesthetic beauty, culture and knowledge can be derived [@boothroyd2019]. Geodiversity, for the most part, used to be considered only in the geoconservation and geoheritage discourse. However, this narrow lens ignores the important interrelationships between quantitative and measurable elements of geodiversity and biodiversity.
+
+The geodiversity-biodiversity relationship is fundamentally about how abiotic variables affect biota, and the effect of geodiversity on biodiversity is theoretically strongest at the landscape scale, as opposed to continental and local scales [@tukiainen2023a]. This therefore represents fertile grounds for the macroecological goals of assessing how environmental changes structure biodiversity. But the framing and interpretation of patterns in the geodiversity-biodiversity relationship are a bit more nuanced. Where traditional ecology might say "soil moisture drives species richness," this instead says, “this landscape has high geodiversity because of its mix of rocky outcrops, sandy soils, and riparian zones---and that combination supports high biodiversity.” This unique way of framing also adds greater value from the persepctives of spatial ecology and conservation planning. 
+
+The theoretical basis for the strong links between biological and geological processes are well established. Empirical studies testing these, let alone proving them, however, are rare and difficult, and the causal mechanisms therefore remain elusive. The limited existing research has seen mixed results; the geodiversity-biodiversity relationship has been found to be positive in most cases, but also negative in systems like dry and arid environments that can have high geodiversity but low biodiversity. Interestingly, taxa like mammals, birds, amphibians and reptiles remain underexplored in this context, while plants, fish and invertebrates have received relatively more attention [@vernham2023]. Moreover, studies typically focus on certain components of geodiversity, such as topographic heterogeneity, over others like landform heterogeneity. @pomara2012 found that the edaphic gradient influences bird species composition in Amazonian Upland forests indirectly through the floristic gradient. Similarly, @antonelli2018 found that soil type heterogeneity and erosion rates are crucial in maintaining mountain building and biodiversity processes, and called for concerted efforts to better understand biosphere-lithosphere interactions. More broadly, there is an urgent need for empirical, quantitative investigations into this relationship that assess both elements holistically [@alahuhta2020].
+
+One hurdle in integrating these two concepts is the fundamental difference in contexts and the consequent lack of equivalency between terms. While the two can be imagined as the same underlying framework with only the units interchanging between species and geofeatures, these units have notable differences in properties which poses a major challenge in the search for process over pattern. Species share evolutionary or phylogenetic relationships, but geofeatures are a function of time [@boothroyd2019]. For instance, one site having five kinds of rock and another having three does not mean much mechanistically; it simply narrates the evolution of the landscape through time, and at most has utility in geoconservation.
+
+However, this is only a matter of how young the discipline still is. More thought into understanding and articulating the significance of geodiversity as part of biodiversity research is required. Realising this "true value" requires cross-disciplinary dialogue and collaboration. The concept being relatively new has also meant that its use has been mostly limited to geoscientists and geoconservation professionals. Additionally, owing to its ongoing conceptual evolution, there is a lack of unified frameworks and quantitative methodologies. Much of the current efforts therefore importantly strive towards a clear conceptual definition and standardised terminology. 
+
+## Aims
+
+In this study, I aim to explore the geodiversity-biodiversity relationship from the perspective of bird communities in dryland systems. Specifically, I ask: (i) whether drylands show lower geodiversity on average than non-drylands (ii) whether all four dimensions of dryland geodiversity are consistently different from non-dryland or global counterparts (iii) how these geodiversity patterns change with continental history (iv) how geodiversity changes with aridity across drylands of the world (v) if dryland geodiversity is correlated with species richness of bird assemblages across drylands of the world. 
+
+# Methods
+
+For this large-scale macroecological study, I use a multitude of publicly available global-level datasets. I combine spatial information on aridity, bird distributions and geodiversity, with a global hexagonal grid of 100 km cell size, to test my specific questions. For each grid cell, I also include its corresponding continent information (spatial, not administrative).
+
+## Defining drylands
+
+I use the latest Global Aridity Index [Version 3, @zomer2022] to delineate the terrestrial surface of the Earth into drylands and non-drylands (@eq-ai), using the widely accepted threshold value of 0.65 [@fao2019].
+
+## Bird assemblages
+
+To quantify dryland bird diversity, I define gridwise species assemblages across the world using global species distribution maps [@birdlifeinternational2025]. I spatially intersect these species ranges with my global hex-grid, producing numerous bird assemblages of 100 km resolution across the world. In each assemblage, the number of species represents species richness (taxonomic diversity), which is my main measure of biodiversity here.
+
+## Geodiversity index
+
+To quantify geodiversity, I use a global dataset developed by @polman2024, who combined existing global raster datasets for each of the four geodiversity dimensions, transformed them into comparable diversity metrics on a 5-point ordinal scale, and finally derived from them a composite geodiversity index which represents the total sum of the individual metrics. 
+
+For soil diversity and lithological diversity, the raster datasets (*GLiM* and *SoilGrids250*) allowed direct evaluation of diversity in terms of number of types of the respective geofeature. However, geomorphological and hydrological diversity had to be assessed using proxy variables, since they do not correspond to categorical data. For the former, the authors measured topographic heterogeneity using standard deviation and range of surface slope, from the *MERIT DEM* dataset. This variable therefore misses out on genetic information about landforms. For hydrology, they measured river length and lake area from *GLoRiC* and a lakes dataset of the world, but how exactly they processed these data into "diversity" form is unclear from their paper [@polman2024].
+
+After aggregating these individual rasters to comparable resolutions, they performed zonal statistics at a 10 km $\times$ 10 km grid resolution, then used a Jenks natural-breaks classification to derive individual metric indices of five classes from very low to very high (1--5). Finally, they calculated the geodiversity index as a sum of all four individual metric indices, thus ranging from 0 to 20. 
+
+# Results & discussion
+
+## Are global drylands equally low in all aspects of geodiversity?
+
+For my preliminary explorations, I first visualised the histograms of geodiversity values across raster cells, comparing dryland-only data against the entire global data (@fig-hist-compar). This presents an interesting finding, that geodiversity in drylands is not particularly different or lower than expected at the global level---neither on average (or median), nor in spread and variability across space. 
+
+![Global distribution of geodiversity index values, for only drylands (top) and the entire Earth (bottom). Histogram bars represent the number of cells assigned a given geodiversity value, scaled to the count of the tallest geodiversity bin. The red vertical lines represent global mean (dotted) and median (full) values.](pics/geodiv_fig_hist_comparison.png){#fig-hist-compar}
+
+On closer inspection, the individual geodiversity dimensions reveal another interesting pattern. The major difference lies in soil diversity, with drylands showing a less skewed distribution and higher average soil diversity (@fig-hist-4dim). The distributions remain largely similar in all other dimensions, although topographic heterogeneity and hydrological diversity in drylands are lower than the global average. 
+
+![Global distribution of four geodiversity metrics (columns), across only drylands (top row) and the entire Earth (bottom row). Histogram bars represent the number of cells assigned a given metric value (1--5), scaled to the count of the tallest bin. The red vertical lines represent global mean (dotted) and median (full) values.](pics/geodiv_fig_hist_4dim.png){#fig-hist-4dim}
+
+It is worth noting that hydrological diversity shows a normal distribution despite the 5-class ordinal scale, unlike the other three dimensions which are all skewed distributions. This could be related to the specifics of how this metric was calculated, details of which are currently lacking. I will look into this further to ensure that the meaning of this metric is comparable to the other three. 
+
+## How does geodiversity change across continents?
+
+My preliminary results do not show any striking difference in geodiversity across continents, except for Africa whose average geodiversity is likely brought down by the vast desert expanses of the Sahara region (@fig-continents).
+
+![Boxplots showing differences in geodiversity index values across continents of the world.](pics/geodiv_fig_continents.png){#fig-continents}
+
+## How does geodiversity change with aridity?
+
+Aridity is simply the complement of self-inverse of the Aridity Index (@eq-ai), and is more intuitive, with higher values representing more extreme hyperarid regions. Globally, geodiversity does not have any noticeable association with aridity except towards hyperarid regions, where it shows an abrupt decay (@fig-aridity). As such, only one of the three globally defined aridity thresholds [@berdugo2022] seems to influence geodiversity---the most extreme threshold usually associated with system-wide breakdown. Interestingly, this decay pattern of geodiversity closely matches that seen in measures of bird taxonomic and functional diversity too (unpub. data). 
+
+![Scatterplot showing change in geodiversity index values with increasing aridity (self-inverse of aridity index). Black points represent 100 km hexagonal grid cells, while the red line visualises the trend using a simple loess smooth fit. The three vertical dashed lines represent aridity thresholds as discussed in @berdugo2022.](pics/geodiv_fig_aridity.png){#fig-aridity}
+
+## Next steps
+
+These results are preliminary, and I will develop robust statistical models to test the strength of these patterns. Moreover, I have not yet explored question (v) of my Aims, so I will also be directly testing my biodiversity variables against geodiversity next. Across these analyses, I will place special emphasis on the extreme aridity threshold to better understand what dryland system breakdown means in the context of geodiversity and biodiversity dimensions.
+
+# References
+
+::: {#refs}
+
+:::
