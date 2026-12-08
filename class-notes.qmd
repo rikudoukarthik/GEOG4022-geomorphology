@@ -1210,7 +1210,7 @@ But in downstream geometry, need to be comparing the "same" *kind* of flow (not 
 
 **Hjulström diagram:**
 
-![Hjulström diagram](pics/hjulstrom_diagram.png)
+![Hjulström diagram](pics/hjulstrom_diagram.png){#fig-hjulstrom}
 
 - Velocity vs grain size; what velocity for erosion, transport, deposition
 - Erosion: 
@@ -1403,7 +1403,7 @@ Earthquakes, heavy rainfall (adds buoyancy), etc. are what change the balance of
 **Effective shear strength:** Coulomb equation
 
 $$
-SS = C + \sigma' tan(\psi)
+SS = C + \sigma' tan(\phi)
 $$
 
 Cohesion, effective normal stress (accounting for buoyancy), angle of internal friction
@@ -1463,7 +1463,7 @@ Little bit increases friction due to surface tension (cohesion), but too much re
 
 ### Slide: translational (planar)
 
-- Sudden, rapid movement of material along flat failure place that is parallel to ground surface
+- Sudden, rapid movement of material along flat failure plane that is parallel to ground surface
 - Block moves with little to no internal disruption
 
 ### Slide: rotational (slump)
@@ -1525,7 +1525,7 @@ Convex slopes usually not prone to mass wasting, they simply diverge/push materi
     - Water is more viscous than air, so settling velocity is slower than in air
 - Loess: typically silt (fine-grained), sediment that gets lifted then settles and blankets landscapes
 
-![](pics/wind_transport.jpg)
+![Compare with @fig-hjulstrom](pics/wind_transport.jpg){width="50%"}
 
 ![](pics/settling_curves.jpg)
 
@@ -1732,8 +1732,11 @@ Convex slopes usually not prone to mass wasting, they simply diverge/push materi
 - High sediment input
 - Low wave energy
 - Gentle relief out to coast
-- Dominant feature: beach
-    - Defined as location along coast where sediment is in motion
+- Dominant feature is beach: location along coast where sediment is in motion
+
+#### Beach
+
+- Beach profile:
     - **Beach ridge:** ridge on landward side; zone of coastal dunes, often vegetated
     - **Berm:** horizontal surface formed by deposition of sediment during backwash; produced by deposition on beach face; only inundated during storm surges
     - **Beach face:** sloping surface partially submerged during high tide; swash zone
@@ -1754,6 +1757,9 @@ Convex slopes usually not prone to mass wasting, they simply diverge/push materi
     - (During last glacial period: Sea level ~120 m lower, ~60 – 150 km seaward)
  
  ![](pics/beach_drift_landforms.png)
+
+#### Deltas
+
 - Deltas: fan-shaped deposit of sediment where a river flows into a body of water (ocean, lake)
     - Reduction of flow velocity results in deposition
     - Characterized by distributaries
@@ -1768,6 +1774,9 @@ Convex slopes usually not prone to mass wasting, they simply diverge/push materi
 ![](pics/delta_shapes.jpg){width="60%"} ![](pics/delta_types.png){width="39%"}
 
 ![](pics/mississippi_backwater_curve.png)
+
+#### Estuaries
+
 - Estuaries: Locations where rivers discharge and mix with oceans, carrying <10% riverine bedload (i.e., not enough deposition for delta)
     - Coastal-plain estuaries (drowned river valleys): V-shaped, triangular/horn-shaped, common on passive margins
     - Fjords (drowned glacial valleys): U-shaped, past glacial lands
@@ -1776,14 +1785,8 @@ Convex slopes usually not prone to mass wasting, they simply diverge/push materi
 
 ![](pics/estuaries_types.jpg)
 
-- Man-made depositional features (structures to prevent longshore drift):
-    - Groin: rock walls perpendicular to coast that trap longshore drift sediment
-        - Results in erosion on downcurrent side of groin (because sediment blocked)
-        - So have to place a series
-    - Jetties: parallel walls connecting backwater to open water; force water to move through to maintain current
-- Coastal wetlands: biologically rich areas in the intertidal zone, flooded twice daily by tides
-    - Saltmarsh: latitudes > 30 deg
-    - Mangrove swamp: latitudes < 30 deg
+#### Reefs
+
 - Reefs:
     - Hard resistant framework of interwoven skeletons of marine organisms (corals), living and dead
     - Tropics: shallow (light), warm (productivity), clear water (light + not buried by sediment), and moderate salinity
@@ -1794,6 +1797,17 @@ Convex slopes usually not prone to mass wasting, they simply diverge/push materi
 
 ![](pics/reef_lifecycle.jpg)
 
+
+#### Other depositional features
+
+- Man-made depositional features (structures to prevent longshore drift):
+    - Groin: rock walls perpendicular to coast that trap longshore drift sediment
+        - Results in erosion on downcurrent side of groin (because sediment blocked)
+        - So have to place a series
+    - Jetties: parallel walls connecting backwater to open water; force water to move through to maintain current
+- Coastal wetlands: biologically rich areas in the intertidal zone, flooded twice daily by tides
+    - Saltmarsh: latitudes > 30 deg
+    - Mangrove swamp: latitudes < 30 deg
 - Submarine channels
     - Large amounts of sediment (rivers & deltas) on continental shelf form turbidity/density currents
     - Submarine flows of sediment-laden water form channels on the ocean floor
@@ -1843,14 +1857,15 @@ Convex slopes usually not prone to mass wasting, they simply diverge/push materi
         - *Restricted to the mountain-valley systems*
     - Continental glaciers
         - Very large, not constrained by valley walls
-        - Extensive, continuous mass of ice; massive thickness (over a mile)
-        - Extant continental ice sheets: Greenland, Antarctica
-    - Ice cap & ice field
-        - Area < 50000 sq. km
-        - Interconnected valley glaciers
-        - Caps: completely covered, no peaks
-        - Fields: highest peaks stick out of ice
-        - Iceland, Alaska, Canada, Scandinavia
+        - Ice sheets:
+            - Extensive, continuous mass of ice; massive thickness (over a mile)
+            - Extant continental ice sheets: Greenland, Antarctica
+        - Ice cap & ice field
+            - Area < 50000 sq. km
+            - Interconnected valley glaciers
+            - Fields: highest peaks stick out of ice
+            - Caps: completely covered, no peaks
+            - Iceland, Alaska, Canada, Scandinavia
 
 ![](pics/cirque_valley_glaciers.jpg)
 

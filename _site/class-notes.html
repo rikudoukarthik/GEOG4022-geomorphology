@@ -1988,10 +1988,14 @@ Fr = \frac{U}{\sqrt{gH}}
 </ul>
 <p><img src="pics/load_types.jpg" class="img-fluid"></p>
 <p><strong>Hjulström diagram:</strong></p>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="pics/hjulstrom_diagram.png" class="img-fluid figure-img"></p>
-<figcaption>Hjulström diagram</figcaption>
+<div id="fig-hjulstrom" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-hjulstrom-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="pics/hjulstrom_diagram.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-hjulstrom-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;1: Hjulström diagram
+</figcaption>
 </figure>
 </div>
 <ul>
@@ -2245,7 +2249,7 @@ Fr = \frac{U}{\sqrt{gH}}
 </ul>
 <p><strong>Effective shear strength:</strong> Coulomb equation</p>
 <p><span class="math display">\[
-SS = C + \sigma' tan(\psi)
+SS = C + \sigma' tan(\phi)
 \]</span></p>
 <p>Cohesion, effective normal stress (accounting for buoyancy), angle of internal friction</p>
 <p><strong>Slope stability:</strong> Factor of Safety Ratio (F)</p>
@@ -2311,7 +2315,7 @@ F = \frac{Shear\ Strength}{Shear\ Stress}
 <section id="slide-translational-planar" class="level3" data-number="10.3.1">
 <h3 data-number="10.3.1" class="anchored" data-anchor-id="slide-translational-planar"><span class="header-section-number">10.3.1</span> Slide: translational (planar)</h3>
 <ul>
-<li>Sudden, rapid movement of material along flat failure place that is parallel to ground surface</li>
+<li>Sudden, rapid movement of material along flat failure plane that is parallel to ground surface</li>
 <li>Block moves with little to no internal disruption</li>
 </ul>
 </section>
@@ -2388,7 +2392,12 @@ F = \frac{Shear\ Strength}{Shear\ Stress}
 </ul></li>
 <li>Loess: typically silt (fine-grained), sediment that gets lifted then settles and blankets landscapes</li>
 </ul>
-<p><img src="pics/wind_transport.jpg" class="img-fluid"></p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="pics/wind_transport.jpg" class="img-fluid figure-img" style="width:50.0%"></p>
+<figcaption>Compare with <a href="#fig-hjulstrom" class="quarto-xref">Figure&nbsp;1</a></figcaption>
+</figure>
+</div>
 <p><img src="pics/settling_curves.jpg" class="img-fluid"></p>
 <ul>
 <li>Aeolian process important in:
@@ -2680,9 +2689,13 @@ F = \frac{Shear\ Strength}{Shear\ Stress}
 <li>High sediment input</li>
 <li>Low wave energy</li>
 <li>Gentle relief out to coast</li>
-<li>Dominant feature: beach
+<li>Dominant feature is beach: location along coast where sediment is in motion</li>
+</ul>
+<section id="beach" class="level4" data-number="12.3.2.1">
+<h4 data-number="12.3.2.1" class="anchored" data-anchor-id="beach"><span class="header-section-number">12.3.2.1</span> Beach</h4>
 <ul>
-<li>Defined as location along coast where sediment is in motion</li>
+<li>Beach profile:
+<ul>
 <li><strong>Beach ridge:</strong> ridge on landward side; zone of coastal dunes, often vegetated</li>
 <li><strong>Berm:</strong> horizontal surface formed by deposition of sediment during backwash; produced by deposition on beach face; only inundated during storm surges</li>
 <li><strong>Beach face:</strong> sloping surface partially submerged during high tide; swash zone</li>
@@ -2707,10 +2720,60 @@ F = \frac{Shear\ Strength}{Shear\ Stress}
 <li>(During last glacial period: Sea level ~120 m lower, ~60 – 150 km seaward)</li>
 </ul></li>
 </ul>
-<p><img src="pics/beach_drift_landforms.png" class="img-fluid"> - Deltas: fan-shaped deposit of sediment where a river flows into a body of water (ocean, lake) - Reduction of flow velocity results in deposition - Characterized by distributaries - Shape determined by dominant energy regime: - Sediment input/river dominated: bird-foot–shaped (Mississippi) - Wave-dominated - Tide-dominated - <strong>Delta avulsion/lobe-switching:</strong> rapid relocation of main stem channel of delta to begin depositing in new area - Node: upstream location where avulsions tend to occur; backwater length scale - Atchafalaya River represents a “preferred” pathway for water/sediment delivery to coast (shorter length, higher energy gradient); so avulsion node is around Old River Control Structure (here, bed depth same as sea level; so in low discharge, saltwater comes in)</p>
+<p><img src="pics/beach_drift_landforms.png" class="img-fluid"></p>
+</section>
+<section id="deltas" class="level4" data-number="12.3.2.2">
+<h4 data-number="12.3.2.2" class="anchored" data-anchor-id="deltas"><span class="header-section-number">12.3.2.2</span> Deltas</h4>
+<ul>
+<li>Deltas: fan-shaped deposit of sediment where a river flows into a body of water (ocean, lake)
+<ul>
+<li>Reduction of flow velocity results in deposition</li>
+<li>Characterized by distributaries</li>
+<li>Shape determined by dominant energy regime:
+<ul>
+<li>Sediment input/river dominated: bird-foot–shaped (Mississippi)</li>
+<li>Wave-dominated</li>
+<li>Tide-dominated</li>
+</ul></li>
+<li><strong>Delta avulsion/lobe-switching:</strong> rapid relocation of main stem channel of delta to begin depositing in new area
+<ul>
+<li>Node: upstream location where avulsions tend to occur; backwater length scale</li>
+<li>Atchafalaya River represents a “preferred” pathway for water/sediment delivery to coast (shorter length, higher energy gradient); so avulsion node is around Old River Control Structure (here, bed depth same as sea level; so in low discharge, saltwater comes in)</li>
+</ul></li>
+</ul></li>
+</ul>
 <p><img src="pics/delta_shapes.jpg" class="img-fluid" style="width:60.0%"> <img src="pics/delta_types.png" class="img-fluid" style="width:39.0%"></p>
-<p><img src="pics/mississippi_backwater_curve.png" class="img-fluid"> - Estuaries: Locations where rivers discharge and mix with oceans, carrying &lt;10% riverine bedload (i.e., not enough deposition for delta) - Coastal-plain estuaries (drowned river valleys): V-shaped, triangular/horn-shaped, common on passive margins - Fjords (drowned glacial valleys): U-shaped, past glacial lands - Bar-built estuaries (lagoons): spit or barrier island encloses embayment, high longshore drift - Tectonic estuaries: down-dropped basins inundated by seawater, common on tectonically active coastlines</p>
+<p><img src="pics/mississippi_backwater_curve.png" class="img-fluid"></p>
+</section>
+<section id="estuaries" class="level4" data-number="12.3.2.3">
+<h4 data-number="12.3.2.3" class="anchored" data-anchor-id="estuaries"><span class="header-section-number">12.3.2.3</span> Estuaries</h4>
+<ul>
+<li>Estuaries: Locations where rivers discharge and mix with oceans, carrying &lt;10% riverine bedload (i.e., not enough deposition for delta)
+<ul>
+<li>Coastal-plain estuaries (drowned river valleys): V-shaped, triangular/horn-shaped, common on passive margins</li>
+<li>Fjords (drowned glacial valleys): U-shaped, past glacial lands</li>
+<li>Bar-built estuaries (lagoons): spit or barrier island encloses embayment, high longshore drift</li>
+<li>Tectonic estuaries: down-dropped basins inundated by seawater, common on tectonically active coastlines</li>
+</ul></li>
+</ul>
 <p><img src="pics/estuaries_types.jpg" class="img-fluid"></p>
+</section>
+<section id="reefs" class="level4" data-number="12.3.2.4">
+<h4 data-number="12.3.2.4" class="anchored" data-anchor-id="reefs"><span class="header-section-number">12.3.2.4</span> Reefs</h4>
+<ul>
+<li>Reefs:
+<ul>
+<li>Hard resistant framework of interwoven skeletons of marine organisms (corals), living and dead</li>
+<li>Tropics: shallow (light), warm (productivity), clear water (light + not buried by sediment), and moderate salinity</li>
+<li>Coral: marine invertebrates with cylindrical body (polyp) which secretes calcium carbonate for hard exoskeleton; live in colonies which form reef structure</li>
+<li>Equilibrium between coral growth &amp; land subsidence/sea level rise</li>
+</ul></li>
+</ul>
+<p><img src="pics/reefs_dist.png" class="img-fluid"></p>
+<p><img src="pics/reef_lifecycle.jpg" class="img-fluid"></p>
+</section>
+<section id="other-depositional-features" class="level4" data-number="12.3.2.5">
+<h4 data-number="12.3.2.5" class="anchored" data-anchor-id="other-depositional-features"><span class="header-section-number">12.3.2.5</span> Other depositional features</h4>
 <ul>
 <li>Man-made depositional features (structures to prevent longshore drift):
 <ul>
@@ -2726,17 +2789,6 @@ F = \frac{Shear\ Strength}{Shear\ Stress}
 <li>Saltmarsh: latitudes &gt; 30 deg</li>
 <li>Mangrove swamp: latitudes &lt; 30 deg</li>
 </ul></li>
-<li>Reefs:
-<ul>
-<li>Hard resistant framework of interwoven skeletons of marine organisms (corals), living and dead</li>
-<li>Tropics: shallow (light), warm (productivity), clear water (light + not buried by sediment), and moderate salinity</li>
-<li>Coral: marine invertebrates with cylindrical body (polyp) which secretes calcium carbonate for hard exoskeleton; live in colonies which form reef structure</li>
-<li>Equilibrium between coral growth &amp; land subsidence/sea level rise</li>
-</ul></li>
-</ul>
-<p><img src="pics/reefs_dist.png" class="img-fluid"></p>
-<p><img src="pics/reef_lifecycle.jpg" class="img-fluid"></p>
-<ul>
 <li>Submarine channels
 <ul>
 <li>Large amounts of sediment (rivers &amp; deltas) on continental shelf form turbidity/density currents</li>
@@ -2747,6 +2799,7 @@ F = \frac{Shear\ Strength}{Shear\ Stress}
 <p><img src="pics/submarine_channel.jpg" class="img-fluid"></p>
 <iframe width="560" height="315" src="https://www.youtube.com/embed/krVkYvJI-PI?si=s8relqn0jvWUs-9L" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen="">
 </iframe>
+</section>
 </section>
 </section>
 </section>
@@ -2802,6 +2855,8 @@ F = \frac{Shear\ Strength}{Shear\ Stress}
 <li>Continental glaciers
 <ul>
 <li>Very large, not constrained by valley walls</li>
+<li>Ice sheets:
+<ul>
 <li>Extensive, continuous mass of ice; massive thickness (over a mile)</li>
 <li>Extant continental ice sheets: Greenland, Antarctica</li>
 </ul></li>
@@ -2809,9 +2864,10 @@ F = \frac{Shear\ Strength}{Shear\ Stress}
 <ul>
 <li>Area &lt; 50000 sq. km</li>
 <li>Interconnected valley glaciers</li>
-<li>Caps: completely covered, no peaks</li>
 <li>Fields: highest peaks stick out of ice</li>
+<li>Caps: completely covered, no peaks</li>
 <li>Iceland, Alaska, Canada, Scandinavia</li>
+</ul></li>
 </ul></li>
 </ul></li>
 </ul>
